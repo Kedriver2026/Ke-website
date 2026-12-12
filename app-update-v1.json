@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "android": {
+    "available": true,
+    "version": "0.2.5",
+    "versionCode": 61
+  },
+  "ios": {
+    "available": false
+  }
+}
